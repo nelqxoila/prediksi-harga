@@ -24,4 +24,4 @@ streamlit run app.py
 R2 mendekati nol: kelima input hampir tidak menjelaskan variasi harga. Hasil prediksi hanya estimasi kasar.
 
 ## Tautan aplikasi
-(isi dengan URL streamlit.app)
+[Prediksi Harga Produk Tokopedia](https://prediksi-harga-tuprak10-dm.streamlit.app/)
